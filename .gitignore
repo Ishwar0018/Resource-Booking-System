@@ -7,3 +7,4 @@ target/
 .settings/
 .env
 *.log
+.DS_Store
